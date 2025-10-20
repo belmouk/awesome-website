@@ -1,0 +1,171 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    font-family: Roboto;
+    margin: 0px;
+    padding: 0px;
+}
+
+.header-container {
+    display: flex;
+    flex-direction: column;
+    padding: 0px 10% 5% 10%;
+}
+
+.header-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 70px;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 80px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.information-cards {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;
+    padding-top: 50px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    width: 200px;
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: space-around;
+    background-color: #3882F6;
+    border-radius: 5px;
+    width: 1000px;
+    height: 150px;
+    align-items: center;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-size: 18px;
+    color: #F9FAF8;
+}
+
+
+.header-container,
+.footer-container {
+    background-color: #1f2937;
+}
+
+.header-text h1 {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+
+.header-text p,
+a,
+button {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+button {
+    background-color: #3882F6;
+    border-radius: 5px;
+    border: 2px solid;
+    padding: 5px 20px;
+}
+
+.information h1 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.header-text {
+    width: 50%;
+}
+
+.information,
+.quote,
+.call-to-action-container {
+    padding: 5% 10%;
+}
+
+
+
+.card img {
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    object-position: center;
+    border-color: #b3ccf0;
+    border: 2px solid;
+    margin-bottom: 10px;
+}
+
+.call-to-action-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.call-to-action button {
+    border-color: white;
+    border: solid 2px;
+    height: 50px;
+}
+
+.title-action {
+    font-size: 25px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+
+.text-action {
+    font-size: 18px;
+    color: #f9faf8;
+}
